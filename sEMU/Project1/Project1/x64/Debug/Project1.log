@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\ysyx\sEMU\Project1\main.cpp(8,10): warning C4101: “M”: 未引用的局部变量
+D:\ysyx\sEMU\Project1\main.cpp(7,10): warning C4101: “R”: 未引用的局部变量
+  Project1.vcxproj -> D:\ysyx\sEMU\Project1\x64\Debug\Project1.exe
